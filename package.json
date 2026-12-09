@@ -26,7 +26,8 @@
   "scripts": {
     "test": "node --test test.js",
     "prepublishOnly": "npm test",
-    "format": "npx prettier@3 --write .",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
     "bench": "node --expose-gc bench/bench.js"
   },
   "repository": {
@@ -48,6 +49,7 @@
   "homepage": "https://github.com/g-ongenae/insomnia-plugin-jsonc#readme",
   "devDependencies": {
     "fast-check": "^4.10.2",
+    "oxfmt": "0.79.0",
     "strip-json-comments": "^5.0.3"
   }
 }

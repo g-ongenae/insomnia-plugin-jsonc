@@ -72,6 +72,17 @@ A request hook scans the body once, character by character, jumping over strings
 
 See [`bench/`](bench/README.md) for a comparison with a regular expression, another scanner and [`strip-json-comments`](https://github.com/sindresorhus/strip-json-comments).
 
+## Development
+
+```sh
+npm ci
+npm test
+npm run format        # format files in place with Oxfmt
+npm run format:check  # check formatting without writing
+```
+
+The formatter, Oxfmt, needs Node 20.19+ or 22.12+. It is a devDependency only, so plugin users never install it.
+
 ## License
 
 MIT
