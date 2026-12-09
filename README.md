@@ -77,11 +77,13 @@ See [`bench/`](bench/README.md) for a comparison with a regular expression, anot
 ```sh
 npm ci
 npm test
+npm run lint          # check JavaScript with Oxlint
 npm run format        # format files in place with Oxfmt
 npm run format:check  # check formatting without writing
 ```
 
-The formatter, Oxfmt, needs Node 20.19+ or 22.12+. It is a devDependency only, so plugin users never install it.
+Oxlint and Oxfmt require Node 20.19+ on the Node 20 line, or Node 22.12 and later. Both are development dependencies.
+Oxlint is pinned to 1.94.0 for compatibility with Linux x64 CPUs that lack AVX.
 
 ## License
 

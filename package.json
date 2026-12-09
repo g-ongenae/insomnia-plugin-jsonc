@@ -26,6 +26,7 @@
   "scripts": {
     "test": "node --test test.js",
     "prepublishOnly": "npm test",
+    "lint": "oxlint --deny-warnings",
     "format": "oxfmt",
     "format:check": "oxfmt --check",
     "bench": "node --expose-gc bench/bench.js"
@@ -50,6 +51,7 @@
   "devDependencies": {
     "fast-check": "^4.10.2",
     "oxfmt": "0.79.0",
+    "oxlint": "1.94.0",
     "strip-json-comments": "^5.0.3"
   }
 }
