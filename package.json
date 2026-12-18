@@ -29,7 +29,8 @@
     "lint": "oxlint --deny-warnings",
     "format": "oxfmt",
     "format:check": "oxfmt --check",
-    "bench": "node --expose-gc bench/bench.js"
+    "bench": "node --expose-gc bench/bench.js",
+    "knip": "knip"
   },
   "repository": {
     "type": "git",
@@ -50,6 +51,7 @@
   "homepage": "https://github.com/g-ongenae/insomnia-plugin-jsonc#readme",
   "devDependencies": {
     "fast-check": "^4.10.2",
+    "knip": "^6.56.2",
     "oxfmt": "0.79.0",
     "oxlint": "1.94.0",
     "strip-json-comments": "^5.0.3"

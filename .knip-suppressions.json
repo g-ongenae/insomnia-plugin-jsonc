@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "suppressions": {
+    "bench/regex.js": {
+      "exports": {
+        "stripJSONComments": {},
+        "stripTrailingCommas": {}
+      }
+    }
+  }
+}
