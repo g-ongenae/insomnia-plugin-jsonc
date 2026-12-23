@@ -83,7 +83,6 @@ npm run format:check  # check formatting without writing
 ```
 
 Oxlint and Oxfmt require Node 20.19+ on the Node 20 line, or Node 22.12 and later. Both are development dependencies.
-Oxlint and Oxfmt are pinned to 1.99.0 and 0.84.0, respectively.
 
 ## License
 
