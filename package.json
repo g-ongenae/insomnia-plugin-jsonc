@@ -52,8 +52,8 @@
   "devDependencies": {
     "fast-check": "^4.10.2",
     "knip": "^6.56.2",
-    "oxfmt": "0.79.0",
-    "oxlint": "1.94.0",
+    "oxfmt": "0.84.0",
+    "oxlint": "1.99.0",
     "strip-json-comments": "^5.0.3"
   }
 }
